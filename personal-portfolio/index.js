@@ -37,7 +37,7 @@ const projectList = document.createElement("ul");
 
 	//Create a header for the title that is nested in the link
 	const titleHeader = document.createElement("h3");
-	titleHeader.textContent = projectTitle;
+	titleHeader.textContent = project.Title;
 	link.appendChild(titleHeader);
 
 	//Create the paragraph for the description
