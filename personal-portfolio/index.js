@@ -18,7 +18,7 @@ const projects = [
 	},
 ];
 
-const projectsSection = document.createElement("projects");
+const projectsSection = document.getElementById("projects-section");
 const projectList = document.createElement("ul");
 
 	//Loops over the array of project objects and create a list item for each project
