@@ -1,4 +1,4 @@
-const projectsInfo = [
+const projects = [
 	{
 		Title: "Resume-Aaron Jessop",
 		url: "#",
@@ -21,13 +21,15 @@ const projectsInfo = [
 const projectsSection = document.createElement("projects");
 const projectList = document.createElement("ul");
 
-projectsInfo.forEach((project) => {
+	//Loops over the array of project objects and create a list item for each project
+    projects.forEach((project) => {
 	const listItem = document.createElement("li");
 	listItem.className = "project";
 
 	//Creates the anchor tag and sets up attributes
 	const link = document.createElement("a");
 	link.setAttribute("href", project.url);
+
 	//If the project has a url, open the link inside a new tab
 	if (project.url !== "#") {
 		link.setAttribute("target", "_blank");
@@ -43,4 +45,10 @@ projectsInfo.forEach((project) => {
 	paragraphDescription.textContent = project.Description;
 
 	//Group together the list items and add it to the unordered list
+	listItem.appendChild(link);
+	listItem.appendChild(paragraphDescription);
+
+	//Append the list item to the project list and then append the project list to the projects section
+	projectList.appendChild(listItem);
+	projectsSection.appendChild(projectList);
 });
