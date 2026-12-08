@@ -35,7 +35,7 @@ const projectList = document.createElement("ul");
 		link.setAttribute("target", "_blank");
 	}
 
-	//Create a header for the title that is nexted in the link
+	//Create a header for the title that is nested in the link
 	const titleHeader = document.createElement("h3");
 	titleHeader.textContent = projectTitle;
 	link.appendChild(titleHeader);
