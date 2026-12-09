@@ -1,4 +1,4 @@
-const projectsInfo = [
+const projects = [
 	{
 		Title: "Resume-Aaron Jessop",
 		url: "#",
@@ -18,11 +18,11 @@ const projectsInfo = [
 	},
 ];
 
-const projectsSection = document.createElement("projects");
+const projectsSection = document.getElementById("projects-section");
 const projectList = document.createElement("ul");
 
 	//Loops over the array of project objects and create a list item for each project
-    projectsInfo.forEach((project) => {
+    projects.forEach((project) => {
 	const listItem = document.createElement("li");
 	listItem.className = "project";
 
@@ -37,7 +37,7 @@ const projectList = document.createElement("ul");
 
 	//Create a header for the title that is nested in the link
 	const titleHeader = document.createElement("h3");
-	titleHeader.textContent = projectTitle;
+	titleHeader.textContent = project.Title;
 	link.appendChild(titleHeader);
 
 	//Create the paragraph for the description
