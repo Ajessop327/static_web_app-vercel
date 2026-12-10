@@ -20,6 +20,7 @@ header {
     display: flex;
     justify-content: center;
     align-items: center;
+    z-index: 10;
 }
 
 .navbar {
@@ -37,4 +38,37 @@ header {
     backdrop-filter: blur(10px);
     border-radius: 50px;
     transform: translateY(10px);
+}
+
+.logo {
+    font-size: 1.25rem;
+    text-decoration: none;
+    color: #be7b0f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin-right: 1rem;
+}
+
+nav ul li a {
+    color: #915d0a;
+    font-size: 1rem;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: #be7b0f;
+    text-decoration: underline;
 }
