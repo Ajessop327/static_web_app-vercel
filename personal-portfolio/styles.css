@@ -1,5 +1,7 @@
+/*Element styled by it's tag*/
+
 body {
-    font-family: "Montserrat", sans-serif;
+  font-family: "Montserrat", sans-serif;
   font-optical-sizing: auto;
   font-weight: 300;
   font-style: normal;
@@ -8,14 +10,16 @@ body {
 h1,
 h2,
 h3 {
-    font-family: "Roboto Mono", monospace;
+  font-family: "Roboto Mono", monospace;
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
 }
 
+/*Element selected by ID*/
+
 #main-header {
-    background-color: #669999;
+    background-color: #009999;
     color: #ffffff;
     position: sticky;
     top: 0;
@@ -24,5 +28,17 @@ h3 {
     align-items: center;
     z-index: 10;
     padding: 20px 10px;
+}
+
+/*Element selected by Class*/
+
+.social-links {
+    background-color: #003333;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border: 1px solid #00000011;
 }
 
