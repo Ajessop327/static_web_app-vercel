@@ -150,5 +150,11 @@ nav ul li a:hover {
     width: 400px;
     height: 100%;
     object-fit: cover;
-    
+}
+
+.card-text {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
