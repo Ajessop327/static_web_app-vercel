@@ -15,7 +15,7 @@ h3 {
 }
 
 #main-header {
-    background-color: #00008B;
+    background-color: #009999;
     color: #ffffff;
     position: sticky;
     top: 0;
@@ -23,6 +23,6 @@ h3 {
     justify-content: center;
     align-items: center;
     z-index: 10;
-    padding: 30px 10px;
+    padding: 20px 10px;
 }
 
