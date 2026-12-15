@@ -35,7 +35,7 @@ h3 {
 
 #projects-section {
   display: flex;
-  justify-content: left;
+  justify-content: space-between;
   gap: 20px;
   flex-wrap: wrap;
 }
