@@ -37,7 +37,7 @@ h3 {
   display: flex;
   justify-content: space-between;
   gap: 20px;
-  flex-wrap: wrap;
+  /*flex-wrap: wrap;*/
 }
 
 /*Element selected by Class*/
