@@ -203,7 +203,7 @@ nav ul li a:hover {
 .accordion-answer {
   max-height: 0;
   overflow: hidden;
-  transition: max-height 0.25x ease;
+  transition: max-height 0.25s ease;
   background-color: #ffffff;
   font-weight: 300;
   margin: 10px;
