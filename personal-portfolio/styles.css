@@ -1,6 +1,7 @@
-/*Element styled by it's tag*/
+/*Elements styled by a tag*/
 
 body {
+  /* Google Font #1 */
   font-family: "Montserrat", sans-serif;
   font-optical-sizing: auto;
   font-weight: 300;
@@ -10,13 +11,14 @@ body {
 h1,
 h2,
 h3 {
+  /* Google Font #2 */
   font-family: "Roboto Mono", monospace;
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
 }
 
-/*Element selected by ID*/
+/*Elements selected by their ID*/
 
 #main-header {
   background-color: #009999;
@@ -31,10 +33,17 @@ h3 {
   border: 1px solid #00000011;
 }
 
-/*Element selected by Class, added color*/
+#projects-section {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/*Element selected by Class*/
 
 .social-links {
-  background-color: #003333;
+  background-color: #000133;
   display: flex;
   justify-content: space-evenly;
   align-items: center;
