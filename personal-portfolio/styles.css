@@ -19,26 +19,25 @@ h3 {
 /*Element selected by ID*/
 
 #main-header {
-    background-color: #009999;
-    color: #ffffff;
-    position: sticky;
-    top: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    z-index: 10;
-    padding: 20px 10px;
-    border: 1px solid #00000011;
+  background-color: #009999;
+  color: #ffffff;
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+  padding: 20px 10px;
+  border: 1px solid #00000011;
 }
 
-/*Element selected by Class*/
+/*Element selected by Class, added color*/
 
 .social-links {
-    background-color: #003333;
-    display: flex;
-    justify-content: space-evenly;
-    align-items: center;
-    padding: 1rem;
-    border: 1px solid #00000011;
+  background-color: #003333;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 1rem;
+  border: 1px solid #00000011;
 }
-
