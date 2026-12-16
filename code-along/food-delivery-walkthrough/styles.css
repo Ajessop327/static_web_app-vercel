@@ -272,3 +272,15 @@ blockquote {
   outline: none;
   border-color: #be7b0f;
 }
+
+.input-group select {
+  padding: 0.5rem;
+  border: 1px solid #00000011;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.input-group select:focus {
+  outline: none;
+  border-color: #be7b04;
+}
