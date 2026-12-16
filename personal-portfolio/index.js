@@ -52,4 +52,10 @@ projects.forEach((project) => {
   //Append the list item to the project list and then append the project list to the projects section
   projectList.appendChild(listItem);
   projectsSection.appendChild(projectList);
+
+  //Add an event listener to the project list
+  projectList.addEventListener("click", () => {
+    projectList.classList.toggle("active");
+    titleHeader.classList.toggle("active");
+  });
 });
