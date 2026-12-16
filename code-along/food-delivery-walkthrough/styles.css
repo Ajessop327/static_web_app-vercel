@@ -284,3 +284,12 @@ blockquote {
   outline: none;
   border-color: #be7b04;
 }
+
+.input-group textarea {
+  padding: 0.5rem;
+  border: 1px solid #00000011;
+  border-radius: 5px;
+  height: 100px;
+  font-size: 1rem;
+  resize: none;
+}
