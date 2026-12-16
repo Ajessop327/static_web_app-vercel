@@ -212,3 +212,34 @@ nav ul li a:hover {
 .accordion-answer.active {
   max-height: 100px;
 }
+
+blockquote {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+#contact {
+  background: #ffffff;
+  padding: 4rem 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+#contact form {
+  flex-grow: 1;
+  max-width: 600px;
+  margin: 0 auto;
+  width: 100%;
+  height: 100%;
+  padding: 2rem;
+  border-radius: 15px;
+  background-color: #f6f6f6;
+}
+
+#contact form h2 {
+  margin: 0;
+  margin-bottom: 2rem;
+}
