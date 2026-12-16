@@ -316,3 +316,11 @@ form button:hover {
   color: #ffffff;
   background: #be7b0f;
 }
+
+footer {
+  background: #f6f6f6;
+  padding: 2rem 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
