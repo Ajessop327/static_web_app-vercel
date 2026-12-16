@@ -293,3 +293,26 @@ blockquote {
   font-size: 1rem;
   resize: none;
 }
+
+.input-group textarea:focus {
+  outline: none;
+  border-color: #be7b0f;
+}
+
+form button {
+  border: none;
+  border-radius: 50px;
+  padding: 0.5rem 2rem;
+  background: #ffffff;
+  color: #be7b0f;
+  font-size: 1rem;
+  margin-top: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+form button:hover {
+  color: #ffffff;
+  background: #be7b0f;
+}
