@@ -51,30 +51,30 @@ h3 {
   border: 1px solid #00000011;
 }
 
-/* Default style */
-.project-list {
-  background-color: #ffffff;
+/* Project descriptions are hidden by default */
+.paragraph-description {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3 ease-out;
+  margin: 0;
 }
 
-/* Styles applied when clicked */
-.project-list.active {
-  background-color: #20b2aa;
+/* Styles applied when toggled on */
+.paragraph-description.active {
+  max-height: 500px;
+  margin-top: 1rem;
 }
 
-.title-header {
-  background-color: #ffffff;
-  color: #000133;
+/* Changes cursor to a pointer when hovering over project title headers */
+.project h3 {
   cursor: pointer;
-  user-select: none;
-  padding: 15px;
-  width: 100%;
-  border: none;
-  text-align: left;
-  outline: none;
-  font-size: 20px;
-  transition: background-color 0.3s ease;
+  background-color: #ffffff;
+  color: #000133;
 }
 
-.title-header.active {
-  color: #000133;
+/* Changes text color when hovering over the project title headers */
+.project h3:hover {
+  background-color: #ffffff;
+  color: #009999;
+  transition: color 0.2s ease-in-out;
 }

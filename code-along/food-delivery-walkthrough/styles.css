@@ -173,7 +173,8 @@ nav ul li a:hover {
 #accordion {
   display: flex;
   justify-content: center;
-  align-items: 800px;
+  align-items: center;
+  max-width: 800px;
   margin: 0 auto;
 }
 
