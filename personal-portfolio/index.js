@@ -33,7 +33,7 @@ projects.forEach((project) => {
   const link = document.createElement("a");
   link.setAttribute("href", project.url);
 
-  //Create a string id for each project with the variable i
+  //Create a string id for each project
   const id = `project-${i}`;
   //If the project has a url, open the link inside a new tab
   if (project.url !== "#") {
